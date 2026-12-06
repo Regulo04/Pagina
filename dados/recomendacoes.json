@@ -6,7 +6,7 @@
     "Mapeados": "G13.2",
     "Justificativa": "A recomendação trata de tecnologias assistivas e apresenta um aspecto que facilita a experiência para a pessoa jogadora.",
     "Texto Original": "If the game needs to disable assistive technologies, remember the player to enable assistive technologies when he finishes playing.",
-    "MAE": "Tecnologia, Aprimoramentos"
+    "MAE": "Tecnologia + Aprimoramentos"
   },
   {
     "Numero": 2,
@@ -24,7 +24,7 @@
     "Mapeados": "G13.4 + A17.5",
     "Justificativa": "A recomendação é referente a um uso possível de tecnologias assistivas. Ademais é uma funcionalidade que visa aprimorar a experiência da pessoa jogadora.",
     "Texto Original": "Easy access and to start the game via assistive technologies.",
-    "MAE": "Tecnologia, Aprimoramentos"
+    "MAE": "Tecnologia + Aprimoramentos"
   },
   {
     "Numero": 4,
@@ -51,7 +51,7 @@
     "Mapeados": "G13.7.1 + P23.4 + A17.6.3 + A17.7",
     "Justificativa": "A recomendação é voltada a informações de maneira ampla e generalista.",
     "Texto Original": "Use audio for all game events.",
-    "MAE": "EVAHS"
+    "MAE": "EVAHs"
   },
   {
     "Numero": 7,
@@ -60,7 +60,7 @@
     "Mapeados": "G13.8 + C24.6",
     "Justificativa": "A recomendação é voltada a informações de maneira ampla e generalista, mas não necessariamente feedback, o que acaba englobando somente as tags referentes à informação.",
     "Texto Original": "Allow repetition of information. Allow additional information to be requested by the player.",
-    "MAE": "EVAHS"
+    "MAE": "EVAHs"
   },
   {
     "Numero": 8,
@@ -78,7 +78,7 @@
     "Mapeados": "G13.10 + T18.1 + T18.20 + C24.3",
     "Justificativa": "A recomendação é voltada a informações e feedbacks de maneira ampla e generalista, o que acaba englobando todas as tags referentes à informação e feedback.",
     "Texto Original": "Use short and objective sentences to communicate with the player.",
-    "MAE": "(?)"
+    "MAE": "Aprimoramentos + EVAHs"
   },
   {
     "Numero": 10,
@@ -87,7 +87,7 @@
     "Mapeados": "G13.11 + C24.23",
     "Justificativa": "A recomendação é voltada a informações de maneira ampla e generalista, sem contemplar feedback. A função proposta na recomendação não é necessariamente essencial à experiência do jogo, mas visa aprimorá-la.",
     "Texto Original": "Allow the player to skip repeated or non-essential information. Don’t allow essential information to be skipped by the player if it is the first time he/she hears it or if the information cannot be repeated.",
-    "MAE": "Aprimoramentos, EVAHs"
+    "MAE": "Aprimoramentos + EVAHs"
   },
   {
     "Numero": 11,
@@ -96,7 +96,7 @@
     "Mapeados": "G13.12",
     "Justificativa": "A recomendação é voltada a informações e feedbacks visuais de maneira ampla e generalista. Entretanto, com o objetivo de agregar à experiência do jogo.",
     "Texto Original": "Providing text or graphical representation for the audio can be useful, as sighted players can play together with visually impaired players.",
-    "MAE": "Aprimoramentos, EVAHs"
+    "MAE": "Aprimoramentos + EVAHs"
   },
   {
     "Numero": 12,
@@ -132,7 +132,7 @@
     "Mapeados": "G13.18 + P23.1.3 + P23.2",
     "Justificativa": "A recomendação gira em torno de esquemas de entrada de dados padrão. Além disso, propõe o uso de um esquema padrão que seja inicialmente acessível para a maioria das pessoas jogadoras, o que poderia facilitar a configuração e ajustes dessas entradas de dados futuramente.",
     "Texto Original": "Provide an easy to use, learn and reach default control scheme for the player.",
-    "MAE": "Aprimoramentos, Tecnologia"
+    "MAE": "Aprimoramentos + Tecnologia"
   },
   {
     "Numero": 16,
@@ -141,7 +141,7 @@
     "Mapeados": "G13.19 + P23.1.3 + P23.2",
     "Justificativa": "A recomendação foca no uso de feedback através do som.",
     "Texto Original": "Use different sounds for valid and invalid feedback on player’s actions.",
-    "MAE": "Regra(?)"
+    "MAE": "Regra"
   },
   {
     "Numero": 17,
@@ -159,7 +159,7 @@
     "Mapeados": "G13.21 + P23.4 + A17.5",
     "Justificativa": "O objetivo da recomendação é trazer uma opção de navegação nos menus do jogo que aprimore a experiência da pessoa jogadora, especialmente para o uso de teclado.",
     "Texto Original": "Numerate options in menus.",
-    "MAE": "EVAHs, Aprimoramentos"
+    "MAE": "EVAHs + Aprimoramentos"
   },
   {
     "Numero": 19,
@@ -168,7 +168,7 @@
     "Mapeados": "G13.22 + P23.4 + A17.5",
     "Justificativa": "O objetivo da recomendação é trazer uma funcionalidade aos menus do jogo que aprimore a experiência da pessoa jogadora.",
     "Texto Original": "Option menus may be horizontal and explore stereo panning.",
-    "MAE": "EVAHs, Aprimoramentos"
+    "MAE": "EVAHs + Aprimoramentos"
   },
   {
     "Numero": 20,
@@ -177,7 +177,7 @@
     "Mapeados": "G13.23 + P23.4 + A17.5",
     "Justificativa": "O objetivo da recomendação é trazer uma funcionalidade aos menus do jogo que aprimore a experiência da pessoa jogadora.",
     "Texto Original": "Distinguish the first and last options of a menu. Use different sounds for navigation to the next or to the previous option.",
-    "MAE": "EVAHs, Aprimoramentos"
+    "MAE": "EVAHs + Aprimoramentos"
   },
   {
     "Numero": 21,
@@ -186,7 +186,7 @@
     "Mapeados": "G13.24 + P23.4 + A17.5 + T18.7",
     "Justificativa": "O objetivo da recomendação é propor uma organização dos menus do jogo que aprimore a experiência da pessoa jogadora.",
     "Texto Original": "Sort the menu options with some criteria (like usage).",
-    "MAE": "EVAHs, Aprimoramentos"
+    "MAE": "EVAHs + Aprimoramentos"
   },
   {
     "Numero": 22,
@@ -195,7 +195,7 @@
     "Mapeados": "G13.26 + P23.4 + A17.5 + T18.7",
     "Justificativa": "O objetivo da recomendação é trazer uma opção de navegação e propor uma organização dos menus do jogo que aprimore a experiência da pessoa jogadora.",
     "Texto Original": "Standardize menu options and shortcuts on all game menus.",
-    "MAE": "EVAHs, Aprimoramentos"
+    "MAE": "EVAHs + Aprimoramentos"
   },
   {
     "Numero": 23,
@@ -213,7 +213,7 @@
     "Mapeados": "G13.28 + P23.4 + A17.5",
     "Justificativa": "O objetivo da recomendação é trazer uma funcionalidade aos menus do jogo que aprimore a experiência da pessoa jogadora.",
     "Texto Original": "Inform the user the total options on a menu.",
-    "MAE": "EVAHs, Aprimoramentos"
+    "MAE": "EVAHs + Aprimoramentos"
   },
   {
     "Numero": 25,
@@ -222,7 +222,7 @@
     "Mapeados": "G13.29 + P23.4 + A17.5",
     "Justificativa": "O objetivo da recomendação é trazer uma funcionalidade aos menus do jogo que aprimore a experiência da pessoa jogadora.",
     "Texto Original": "Allow repetition of the option without scrolling back and forth.",
-    "MAE": "EVAHs, Aprimoramentos"
+    "MAE": "EVAHs + Aprimoramentos"
   },
   {
     "Numero": 26,
@@ -240,7 +240,7 @@
     "Mapeados": "G13.31 + T18.29.1",
     "Justificativa": "A recomendação é voltada a informações e feedbacks sonoros de maneira ampla e generalista.",
     "Texto Original": "Avoid emphasizing sounds which are aesthetic only, and which distract or do not help the player, in detriment of more functional sounds.",
-    "MAE": "EVAHS"
+    "MAE": "EVAHs"
   },
   {
     "Numero": 28,
@@ -321,7 +321,7 @@
     "Mapeados": "G13.40 + P23.8.1 + P23.8.5 + T18.9 + T18.29.1",
     "Justificativa": "A recomendação trata do uso de objetos voltado à interação da pessoa jogadora com o mundo do jogo.",
     "Texto Original": "Object usage should be coherent with the object’s expected behavior.",
-    "MAE": "Mecânica, Regras"
+    "MAE": "Mecanica + Regras"
   },
   {
     "Numero": 37,
@@ -339,7 +339,7 @@
     "Mapeados": "G13.42 + P23.3.1 + A17.9 + T18.9",
     "Justificativa": "A recomendação diz respeito a todas as informações durante o jogo e também possíveis feedbacks referentes a ações da pessoa usuária.",
     "Texto Original": "Centralize the player on the scene.",
-    "MAE": "Regras, EVAHs"
+    "MAE": "Regras + EVAHs"
   },
   {
     "Numero": 39,
@@ -348,7 +348,7 @@
     "Mapeados": "G13.43 + P23.3.1 + P23.8.2 + A17.9 + T18.9",
     "Justificativa": "As vozes caracterizam personagens jogáveis e que compõem o ambiente, o que é referente ao Info P e Info A, existem casos que a pessoa jogadora inicia um diálogo portanto feedback se aplica e as vozes podem vir a interferir na composição da narrativa ao depender das características das vozes.",
     "Texto Original": "Use voices to characterize characters. Try using a unique voice for the player’s avatar.",
-    "MAE": "História, EVAHs"
+    "MAE": "Historia + EVAHs"
   },
   {
     "Numero": 40,
@@ -357,7 +357,7 @@
     "Mapeados": "G13.44 + P23.3.1 + A17.9 + A17.10.2 + T18.9 + T18.29.2 + C24.1",
     "Justificativa": "O feedback é o ponto central da recomendação.",
     "Texto Original": "Provide feedback to the player relative to the avatar’s position.",
-    "MAE": "Mecânica e EVAHs"
+    "MAE": "Mecanica + EVAHs"
   },
   {
     "Numero": 41,
@@ -366,7 +366,7 @@
     "Mapeados": "G13.45 + P23.3.1 + A17.9 + T18.9",
     "Justificativa": "Os diálogos são informações trocadas entre personagens e esses diálogos podem interferir na composição da narrativa a depender do seu conteúdo.",
     "Texto Original": "Use dialogs between characters to provide information to the player or to describe them.",
-    "MAE": "História, EVAHs"
+    "MAE": "Historia + EVAHs"
   },
   {
     "Numero": 42,
@@ -393,7 +393,7 @@
     "Mapeados": "G13.48",
     "Justificativa": "O tempo pode ser um desafio a se superar mas também pode ser referente as mecânicas do jogo.",
     "Texto Original": "Provide enough time to gameplay tasks with time requirements.",
-    "MAE": "Regras, Mecânica, Objetivo"
+    "MAE": "Regras + Mecanica + Objetivo"
   },
   {
     "Numero": 45,
@@ -402,7 +402,7 @@
     "Mapeados": "P23.5",
     "Justificativa": "Os sistemas de reconhecimento de voz podem ser considerados TA e podem ser utilizados para dar entradas no jogo. As mecânicas do jogo podem ser afetadas por esse sistema de entrada.",
     "Texto Original": "Quando aplicável, o jogo deve permitir diferentes sistemas de reconhecimento de voz e volume, através de palavras individuais de um vocabulário pequeno",
-    "MAE": "Tecnologia, Mecânica"
+    "MAE": "Tecnologia + Mecânica"
   },
   {
     "Numero": 46,
@@ -411,7 +411,7 @@
     "Mapeados": "T18.12 + A17.1.2 + C24.9",
     "Justificativa": "A configuração das dependências do tempo são uma configuração do jogo. O tempo pode ser considerado um desafio a ser superado, como o tempo é ajustável a pessoa pode propor o nível de desafio que gostaria. As mecânicas do jogo podem ser afetadas por alterações na velocidade dos eventos, movimentos e ações.",
     "Texto Original": "Provide a means of setting time-dependent characteristics such as sensitivity and speed of events, movements, and game actions.",
-    "MAE": "Regra, Mecânica"
+    "MAE": "Regra + Mecanica"
   },
   {
     "Numero": 47,
@@ -420,7 +420,7 @@
     "Mapeados": "A17.2.1",
     "Justificativa": "Essa exploração sem falhas pode ajudar a pessoa a compreender melhor o jogo, a ausência de falhas possíveis permite a pessoa criar seus próprios desafios e essa forma pode facilitar a interação com mecânicas e controles do jogo devido ao ambiente livre de situações negativas decorrentes de falhas da pessoa.",
     "Texto Original": "The game should offer a way in which the player can explore the game without failures",
-    "MAE": "Aprimoramentos, Objetivo, Regra"
+    "MAE": "Aprimoramentos + Objetivo + Regra"
   },
   {
     "Numero": 48,
@@ -465,7 +465,7 @@
     "Mapeados": "T18.6 + C24.13",
     "Justificativa": "O meio de ajuda pode ser através de ajustes realizados na entrada de dados. As informações auxiliares citadas podem ser referentes ao avatar ou ao ambiente.",
     "Texto Original": "Provide means to help players explore the virtual environment of the game by accessing content and interactive elements through easy orientation, moving through cardinal points and/or degrees, to determine where they are in the game.",
-    "MAE": "Mecânica (?)"
+    "MAE": "Mecanica"
   },
   {
     "Numero": 53,
@@ -483,7 +483,7 @@
     "Mapeados": "T18.10",
     "Justificativa": "Os sumários são uma fonte de informação a respeito do jogo e seu estado. Não está descrito todos os tipos de informação contida nesses sumários, portanto optou-se por caracterizar como Info G.",
     "Texto Original": "Allow the player to visualize their progress summaries during the different phases of a game, such as punctuation, lives and challenges.",
-    "MAE": "Objetivos, EVAHs"
+    "MAE": "Objetivos + EVAHs"
   },
   {
     "Numero": 55,
@@ -492,7 +492,7 @@
     "Mapeados": "T18.11 + C24.24",
     "Justificativa": "As interfaces hápticas podem servir tanto para entrada quanto para saída (Feedback).",
     "Texto Original": "Include haptic interfaces features such as vibration and touch features.",
-    "MAE": "EVAHs, Tecnologia"
+    "MAE": "EVAHs + Tecnologia"
   },
   {
     "Numero": 56,
@@ -537,7 +537,7 @@
     "Mapeados": "T18.26 + P23.4 + A17.5 + G13.25 + C24.28",
     "Justificativa": "As teclas de atalho são uma forma de entrada da pessoa usuária, as opções do jogo poderão estar dispostas em menus e a existência dessas teclas de atalho melhoram a experiência da pessoa usuária.",
     "Texto Original": "Provide shortcut keys to interact in the game options and to access information, such as to save, exit, pause, access help, and so on",
-    "MAE": "Tecnologia, EVAHs, Aprimoramentos"
+    "MAE": "Tecnologia + EVAHs + Aprimoramentos"
   },
   {
     "Numero": 61,
@@ -573,7 +573,7 @@
     "Mapeados": "C24.4.1",
     "Justificativa": "Os inimigos são uma parte do ambiente, portanto informações dos inimigos é informação do ambiente.",
     "Texto Original": "Enemy marking: recommends the application of “different sounds for different enemy strengths. As larger enemies approach, the sound could get progressively louder or more fierce to alert the visually impaired gamer.”",
-    "MAE": "EVAHs, Regras"
+    "MAE": "EVAHs + Regras"
   },
   {
     "Numero": 65,
@@ -582,7 +582,7 @@
     "Mapeados": "C24.10 + P23.7",
     "Justificativa": "As dublagens oferecem informações sobre o jogo como um todo. O leitor de telas e o sintetizador do jogo são TAs. Os menus e o processo de instalação estão incluídos nessas dublagens.",
     "Texto Original": "Text to speech: suggests to “provide pre-recorded dubbing for the text, including menus and installers. If it is not possible, to ensure the proper functioning of screen reader or game built-in speech synthesizer.”",
-    "MAE": "Tecnologia, EVAHs"
+    "MAE": "Tecnologia + EVAHs"
   },
   {
     "Numero": 66,
@@ -591,7 +591,7 @@
     "Mapeados": "C24.11",
     "Justificativa": "Os modos de ajuda vão influenciar as mecânicas do jogo e permitem o jogador escolher o nível de seu desafio. Esses modos de ajuda podem melhorar a experiência do usuário mais casual.",
     "Texto Original": "Auto aim (Auxiliary Mode): proposes that the game should “include auxiliary modes, with shortcuts to game secrets (“auto-aim”, “cheat”), such as direct access to secret areas and power steering.”",
-    "MAE": "Mecânica, Regra, Aprimoramentos"
+    "MAE": "Mecanica + Regra + Aprimoramentos"
   },
   {
     "Numero": 67,
@@ -627,6 +627,6 @@
     "Mapeados": "C24.35",
     "Justificativa": "As configurações padrão são uma configuração do jogo. A existência de configurações padrão para diferentes grupos facilita a configuração do jogo para atender às necessidades de cada pessoa jogadora.",
     "Texto Original": "Presetting recommended features per group: asks to preset certain “game features recommended for people with visual, hearing, and motor disabilities. In this way, they act as initial and optional sets presented by the game.”",
-    "MAE": "Tecnologia, Aprimoramentos"
+    "MAE": "Tecnologia + Aprimoramentos"
   }
 ]

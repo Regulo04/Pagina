@@ -1,4 +1,5 @@
 let dados = [];
+const colunasOcultas = new Set();
 
 const mapeamentoFiltros = {
   "filtro_Tag_ED": " ED ",
@@ -18,15 +19,14 @@ const mapeamentoFiltros = {
 };
 
 const mapeamentoFiltrosMAE = {
-  "filtro_Mae_EVAH": "EVAHs ",
+  "filtro_Mae_EVAH": "EVAHs",
   "filtro_Mae_Tecnologia": "Tecnologia",
   "filtro_Mae_Apri": "Apri",
-  "filtro_Mae_Mecanica": "Mecânica",
+  "filtro_Mae_Mecanica": "Mecanica",
   "filtro_Mae_Narrativa": "Narrativa",
   "filtro_Mae_Regra": "Regra",
   "filtro_Mae_Historia": "Historia",
   "filtro_Mae_Objetivos": "Objetivos"
-  
 };
 
 function generateTable(data) {
@@ -37,12 +37,18 @@ function generateTable(data) {
   }
 
   const table = document.createElement("table");
-  const columns = Object.keys(data[0]);
+  const columns = Object.keys(data[0]).filter(c => !colunasOcultas.has(c));
 
   const header = document.createElement("tr");
   columns.forEach(column => {
     const th = document.createElement("th");
     th.textContent = column;
+    th.style.cursor = "pointer";
+    th.title = "Clique para ocultar";
+    th.addEventListener("click", () => {
+      colunasOcultas.add(column);
+      atualizarTabela();
+    });
     header.appendChild(th);
   });
   table.appendChild(header);
@@ -58,6 +64,23 @@ function generateTable(data) {
   });
 
   return table;
+}
+
+function atualizarControlesColunas() {
+  const container = document.getElementById("colunasOcultas");
+  if (!container) return;
+  container.innerHTML = "";
+
+  colunasOcultas.forEach(coluna => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.textContent = "＋ " + coluna;
+    btn.addEventListener("click", () => {
+      colunasOcultas.delete(coluna);
+      atualizarTabela();
+    });
+    container.appendChild(btn);
+  });
 }
 
 function getMapeamentoSelecionado() {
@@ -80,6 +103,7 @@ function atualizarTabela() {
       filtros.push(mapeamento[id].toLowerCase());
     }
   });
+
   const campo = mapeamento === mapeamentoFiltrosMAE ? "MAE" : "Tags";
   let dadosFiltrados = dados;
   if (filtros.length > 0) {
@@ -92,6 +116,7 @@ function atualizarTabela() {
   const container = document.getElementById("tabela");
   container.innerHTML = "";
   container.appendChild(generateTable(dadosFiltrados));
+  atualizarControlesColunas();
 }
 
 async function loadTable() {
