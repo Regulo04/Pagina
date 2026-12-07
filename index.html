@@ -8,11 +8,19 @@
 </head>
 <body>
   <h1>Recomendações</h1>
-
-<label><input type="checkbox" id="filtro_Tag_Controle">Controle</label>
+<form>
+  <fieldset>
+    <legend>Gostaria de filtrar pelo MAE ou Marcadores</legend>
+    <input type="radio" id="MAE" name="opcaoMaeTAG" value="MAE">
+    <label for="MAE">MAE</label><br>
+    <input type="radio" id="TAG" name="opcaoMaeTAG" value="TAG" checked>
+    <label for="TAG">Marcador</label><br>
+  </fieldset>  
+</form>
+<div id="filtrosTAG">   
+<label><input type="checkbox" id="filtro_Tag_ED">Entrada de Dados</label>
 <label><input type="checkbox" id="filtro_Tag_TA">TA</label>
 <label><input type="checkbox" id="filtro_Tag_QV"> Aprimoramentos</label>
-<label><input type="checkbox" id="filtro_Tag_InfoE"> Info E</label>
 <label><input type="checkbox" id="filtro_Tag_InfoG"> Info G</label>
 <label><input type="checkbox" id="filtro_Tag_InfoA"> Info A</label>
 <label><input type="checkbox" id="filtro_Tag_Feedback"> Feedback</label>
@@ -20,11 +28,22 @@
 <label><input type="checkbox" id="filtro_Tag_Tutorial">Tutorial</label>
 <label><input type="checkbox" id="filtro_Tag_CJ">Configurações do Jogo</label>
 <label><input type="checkbox" id="filtro_Tag_Mecanica">Mecânica</label>
-<label><input type="checkbox" id="filtro_Tag_Narrativa">Narrativa</label>
+<label><input type="checkbox" id="filtro_Tag_Historia">Historia</label>
 <label><input type="checkbox" id="filtro_Tag_Desafio">Desafio</label>
 <label><input type="checkbox" id="filtro_Tag_Menu">Menu</label>
+</div>
+<div id="filtrosMAE">
+<label><input type="checkbox" id="filtro_Mae_Tecnologia">Tecnologia</label>
+<label><input type="checkbox" id="filtro_Mae_EVAH">EVAHs</label>
+<label><input type="checkbox" id="filtro_Mae_Mecanica">Mecanica</label>
+<label><input type="checkbox" id="filtro_Mae_Apri">Aprimoramentos</label>
+<label><input type="checkbox" id="filtro_Mae_Historia">Historia</label>
+<label><input type="checkbox" id="filtro_Mae_Narrativa">Narrativa</label>
+<label><input type="checkbox" id="filtro_Mae_Regra">Regra</label>
+<label><input type="checkbox" id="filtro_Mae_Objetivos">Objetivos</label>
+</div> 
   <div class="tabela">
-
+<div id="colunasOcultas"></div>
 <table id="tabela"></table>
 </div>
   <script src="script.js"></script>
