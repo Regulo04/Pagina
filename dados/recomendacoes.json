@@ -11,7 +11,7 @@
   {
     "Numero": 2,
     "Tags": " TA + Instalação",
-    "Texto Nosso": "Compatibilidade das interfaces de configuração com tecnologias assistivas, providenciando uma forma acessível de repassar o progresso da instalação.",
+    "Texto Nosso": "Compatibilidade das interfaces de configuração com tecnologias assistivas, fornecendo uma forma acessível de repassar o progresso da instalação.",
     "Mapeados": "G13.3 + T18.17",
     "Justificativa": "A recomendação trata de tecnologias assistivas frente às interfaces de instalação de um jogo.",
     "Texto Original": "Compatibility of the setup interfaces with assistive technologies, providing an accessible way to convey the installation progress.",
@@ -37,8 +37,8 @@
   },
   {
     "Numero": 5,
-    "Tags": "CJ",
-    "Texto Nosso": "Providencie uma forma de testar a posição dos alto-falantes antes de iniciar o jogo.",
+    "Tags": "Conf. Jogo",
+    "Texto Nosso": "Forneça uma forma de testar a posição dos alto-falantes antes de iniciar o jogo.",
     "Mapeados": "G13.6",
     "Justificativa": "Originalmente a recomendação diz respeito ao teste dos alto-falantes com a intenção de configurá-los, antes ou durante o jogo.",
     "Texto Original": "Provide a way to test the speaker positions before starting the game.",
@@ -64,7 +64,7 @@
   },
   {
     "Numero": 8,
-    "Tags": "CJ",
+    "Tags": "Conf. Jogo",
     "Texto Nosso": "Permita a customização das configurações de volume e de sons incluindo opções como: controle de duração, opções de controle individual de volumes e opções de suspenção para: narrativas, ruídos ambientes e músicas.",
     "Mapeados": "G13.9 + T18.30 + C24.16 + C24.32",
     "Justificativa": "A recomendação foca na customização e configuração de um elemento do jogo.",
@@ -92,7 +92,7 @@
   {
     "Numero": 11,
     "Tags": "Feedback + Info G + Apri",
-    "Texto Nosso": "Providenciar representação gráfica ou textual para o áudio pode ser útil, assim pessoas com visão poderão jogar juntamente de pessoas com deficiência visual.",
+    "Texto Nosso": "Fornecer representação gráfica ou textual para o áudio pode ser útil, assim pessoas com visão poderão jogar juntamente de pessoas com deficiência visual.",
     "Mapeados": "G13.12",
     "Justificativa": "A recomendação é voltada a informações e feedbacks visuais de maneira ampla e generalista. Entretanto, com o objetivo de agregar à experiência do jogo.",
     "Texto Original": "Providing text or graphical representation for the audio can be useful, as sighted players can play together with visually impaired players.",
@@ -100,7 +100,7 @@
   },
   {
     "Numero": 12,
-    "Tags": "CJ + ED ",
+    "Tags": "Conf. Jogo + E. Dados ",
     "Texto Nosso": "Permita que a pessoa jogadora possa customizar os controles do jogo.",
     "Mapeados": "G13.13 + P23.1.3 + P23.2 + T18.19.1 + C24.19 + C24.31",
     "Justificativa": "A recomendação foca na customização e configuração das entradas utilizadas no jogo.",
@@ -110,7 +110,7 @@
   {
     "Numero": 13,
     "Tags": "Feedback",
-    "Texto Nosso": "Providencie feedback imediato com som para entradas do usuário.",
+    "Texto Nosso": "Forneça feedback imediato com som para entradas do usuário.",
     "Mapeados": "G13.14 + P23.1.3 + P23.2 + P23.4 + T18.21",
     "Justificativa": "A recomendação foca no uso de feedback através do som.",
     "Texto Original": "Provide immediate sound feedback for player inputs.",
@@ -127,8 +127,8 @@
   },
   {
     "Numero": 15,
-    "Tags": "CJ + ED + Apri",
-    "Texto Nosso": "Providencie um esquema de controle padrão fácil de usar, aprender e alcançar para a pessoa jogadora.",
+    "Tags": "Conf. Jogo + E. Dados + Apri",
+    "Texto Nosso": "Forneça um esquema de controle padrão fácil de usar, aprender e alcançar para a pessoa jogadora.",
     "Mapeados": "G13.18 + P23.1.3 + P23.2",
     "Justificativa": "A recomendação gira em torno de esquemas de entrada de dados padrão. Além disso, propõe o uso de um esquema padrão que seja inicialmente acessível para a maioria das pessoas jogadoras, o que poderia facilitar a configuração e ajustes dessas entradas de dados futuramente.",
     "Texto Original": "Provide an easy to use, learn and reach default control scheme for the player.",
@@ -141,7 +141,7 @@
     "Mapeados": "G13.19 + P23.1.3 + P23.2",
     "Justificativa": "A recomendação foca no uso de feedback através do som.",
     "Texto Original": "Use different sounds for valid and invalid feedback on player’s actions.",
-    "MAE": "Regra"
+    "MAE": "Regra + Mecânica"
   },
   {
     "Numero": 17,
@@ -353,16 +353,16 @@
   {
     "Numero": 40,
     "Tags": "Feedback",
-    "Texto Nosso": "Providencie feedback para a pessoa jogadora em relação à posição do avatar.",
+    "Texto Nosso": "Forneça feedback para a pessoa jogadora em relação à posição do avatar.",
     "Mapeados": "G13.44 + P23.3.1 + A17.9 + A17.10.2 + T18.9 + T18.29.2 + C24.1",
     "Justificativa": "O feedback é o ponto central da recomendação.",
     "Texto Original": "Provide feedback to the player relative to the avatar’s position.",
-    "MAE": "Mecanica + EVAHs"
+    "MAE": "Mecanica"
   },
   {
     "Numero": 41,
     "Tags": "Info P. + Historia + Info A.",
-    "Texto Nosso": "Utilize diálogos entre personagens para providenciar informações para a pessoa jogadora.",
+    "Texto Nosso": "Utilize diálogos entre personagens para fornecer informações para a pessoa jogadora.",
     "Mapeados": "G13.45 + P23.3.1 + A17.9 + T18.9",
     "Justificativa": "Os diálogos são informações trocadas entre personagens e esses diálogos podem interferir na composição da narrativa a depender do seu conteúdo.",
     "Texto Original": "Use dialogs between characters to provide information to the player or to describe them.",
@@ -380,16 +380,16 @@
   {
     "Numero": 43,
     "Tags": "Tutorial",
-    "Texto Nosso": "Providencie um tutorial em áudio para jogadores novatos ou informação suficiente no jogo para ajudá-los a jogar o jogo.",
+    "Texto Nosso": "Forneça um tutorial em áudio para jogadores novatos ou informação suficiente no jogo para ajudá-los a jogar o jogo.",
     "Mapeados": "G13.47 + P23.3.2 + A17.2.2 + A17.9 + T18.4 + T18.25 + C24.12",
-    "Justificativa": "O tutorial é ponto central da recomendação",
+    "Justificativa": "O tutorial é ponto central da recomendação.",
     "Texto Original": "Provide an audio tutorial to first time players or enough in-game information to help them to play the game.",
     "MAE": "NA"
   },
   {
     "Numero": 44,
     "Tags": "Desafio + Mecânica",
-    "Texto Nosso": "Providencie tempo suficiente para a reação e realização de tarefas dependentes de tempo no jogo.",
+    "Texto Nosso": "Forneça tempo suficiente para a reação e realização de tarefas dependentes de tempo no jogo.",
     "Mapeados": "G13.48",
     "Justificativa": "O tempo pode ser um desafio a se superar mas também pode ser referente as mecânicas do jogo.",
     "Texto Original": "Provide enough time to gameplay tasks with time requirements.",
@@ -397,7 +397,7 @@
   },
   {
     "Numero": 45,
-    "Tags": "TA + ED + Mecânica",
+    "Tags": "TA + E. Dados + Mecânica",
     "Texto Nosso": "Quando aplicável, o jogo deve permitir diferentes sistemas de reconhecimento de voz e volume, através de palavras individuais de um vocabulário pequeno",
     "Mapeados": "P23.5",
     "Justificativa": "Os sistemas de reconhecimento de voz podem ser considerados TA e podem ser utilizados para dar entradas no jogo. As mecânicas do jogo podem ser afetadas por esse sistema de entrada.",
@@ -406,8 +406,8 @@
   },
   {
     "Numero": 46,
-    "Tags": "CJ + Desafio + Mecânica",
-    "Texto Nosso": "Providencie uma forma de configurar as características dependentes de tempo como sensibilidade e velocidade de eventos, movimentos e ações do jogo.",
+    "Tags": "Conf. Jogo + Desafio + Mecânica",
+    "Texto Nosso": "Forneça uma forma de configurar as características dependentes de tempo como sensibilidade e velocidade de eventos, movimentos e ações do jogo.",
     "Mapeados": "T18.12 + A17.1.2 + C24.9",
     "Justificativa": "A configuração das dependências do tempo são uma configuração do jogo. O tempo pode ser considerado um desafio a ser superado, como o tempo é ajustável a pessoa pode propor o nível de desafio que gostaria. As mecânicas do jogo podem ser afetadas por alterações na velocidade dos eventos, movimentos e ações.",
     "Texto Original": "Provide a means of setting time-dependent characteristics such as sensitivity and speed of events, movements, and game actions.",
@@ -435,16 +435,16 @@
     "Numero": 49,
     "Tags": "TA",
     "Texto Nosso": "Garanta que as mensagens e etiquetas do jogo sejam compatíveis com o leitor de telas.",
-    "Mapeados": "A17.6.1 + P23.1.2 + A 17.7 + T18.18 + C24.27",
+    "Mapeados": "A17.6.1 + P23.1.2 + A17.7 + T18.18 + C24.27",
     "Justificativa": "A recomendação cita compatibilidade com o leitor de telas, que é uma TA.",
     "Texto Original": "Game messages and labels should be compatible with screen readers. Gamers should be able to use simple gestures to access the majority of the text messages, which should be read by the screen readers. When the game shows a visual message, it should be recommended to present an equivalent audio message to indicate what has been done.",
     "MAE": "Tecnologia"
   },
   {
     "Numero": 50,
-    "Tags": " ED ",
+    "Tags": " E. Dados ",
     "Texto Nosso": "Garanta que pessoas jogadoras possam usar gestos simples para acessar a maioria das mensagens de texto que devem ser lidas pelo leitor de telas.",
-    "Mapeados": "A17.6.2 + P23.1.2 + A 17.7 + T18.18 + C24.27",
+    "Mapeados": "A17.6.2 + P23.1.2 + A17.7 + T18.18 + C24.27",
     "Justificativa": "Os gestos citados podem ser interpretados como uma forma de entrada.",
     "Texto Original": "Game messages and labels should be compatible with screen readers. Gamers should be able to use simple gestures to access the majority of the text messages, which should be read by the screen readers. When the game shows a visual message, it should be recommended to present an equivalent audio message to indicate what has been done.",
     "MAE": "Tecnologia"
@@ -460,16 +460,16 @@
   },
   {
     "Numero": 52,
-    "Tags": "Info A + info P + ED ",
-    "Texto Nosso": "Providencie um meio de ajudar as pessoas jogadoras a explorar o ambiente virtual do jogo acessando conteúdo e elementos interativos com fácil orientação, pontos cardeais e/ou graus, para determinar onde estão no jogo.",
+    "Tags": "Info A + info P + E. Dados ",
+    "Texto Nosso": "Forneça um meio de ajudar as pessoas jogadoras a explorar o ambiente virtual do jogo acessando conteúdo e elementos interativos com fácil orientação, pontos cardeais e/ou graus, para determinar onde estão no jogo.",
     "Mapeados": "T18.6 + C24.13",
     "Justificativa": "O meio de ajuda pode ser através de ajustes realizados na entrada de dados. As informações auxiliares citadas podem ser referentes ao avatar ou ao ambiente.",
     "Texto Original": "Provide means to help players explore the virtual environment of the game by accessing content and interactive elements through easy orientation, moving through cardinal points and/or degrees, to determine where they are in the game.",
-    "MAE": "Mecanica"
+    "MAE": "Mecanica + Aprimoramentos"
   },
   {
     "Numero": 53,
-    "Tags": " ED ",
+    "Tags": " E. Dados ",
     "Texto Nosso": "Utilize padrões de navegação para fácil navegação.",
     "Mapeados": "T18.8 + C24.22",
     "Justificativa": "Os padrões de navegação podem ser usados para melhor uso das entradas da pessoa.",
@@ -479,7 +479,7 @@
   {
     "Numero": 54,
     "Tags": "Info G",
-    "Texto Nosso": "Permita que a pessoa jogadora visualize sumários de seu progresso durante fases diferentes do jogo incluindo pontuação, vidas restantes e desafios.",
+    "Texto Nosso": "Permita que a pessoa jogadora consulte sumários de seu progresso durante fases diferentes do jogo incluindo pontuação, vidas restantes e desafios.",
     "Mapeados": "T18.10",
     "Justificativa": "Os sumários são uma fonte de informação a respeito do jogo e seu estado. Não está descrito todos os tipos de informação contida nesses sumários, portanto optou-se por caracterizar como Info G.",
     "Texto Original": "Allow the player to visualize their progress summaries during the different phases of a game, such as punctuation, lives and challenges.",
@@ -487,7 +487,7 @@
   },
   {
     "Numero": 55,
-    "Tags": " ED + Feedback",
+    "Tags": " E. Dados + Feedback",
     "Texto Nosso": "Inclua interfaces hápticas como feedback por vibração e touch.",
     "Mapeados": "T18.11 + C24.24",
     "Justificativa": "As interfaces hápticas podem servir tanto para entrada quanto para saída (Feedback).",
@@ -496,7 +496,7 @@
   },
   {
     "Numero": 56,
-    "Tags": " ED + TA",
+    "Tags": " E. Dados + TA",
     "Texto Nosso": "Permita o uso de diversos meios de entrada.",
     "Mapeados": "T18.14 + C24.25",
     "Justificativa": "Os meios de entrada diversos implicam em mudanças no controle do jogo. TAs podem ser um dos meios de entrada permitidos.",
@@ -515,7 +515,7 @@
   {
     "Numero": 58,
     "Tags": "Apri",
-    "Texto Nosso": "Inclua mecanismos de correção de erro, como permitir o retorno a um ponto seguro do jogo, providenciando mensagens claramente indicando o erro.",
+    "Texto Nosso": "Inclua mecanismos de correção de erro, como permitir o retorno a um ponto seguro do jogo, fornecendo mensagens claramente indicando o erro.",
     "Mapeados": "T18.23",
     "Justificativa": "Diminuir a ocorrência de erros implica em uma experiência melhor para a pessoa jogadora.",
     "Texto Original": "Include mechanisms that provide error correction, such as allowing the player to return to a safe point in the game, providing messages clearly indicating the reason for the error, and so on.",
@@ -524,7 +524,7 @@
   {
     "Numero": 59,
     "Tags": "Tutorial + Instalação",
-    "Texto Nosso": "Providencie um manual e instruções para a instalação e configuração inicial do jogo.",
+    "Texto Nosso": "Forneça um manual e instruções para a instalação e configuração inicial do jogo.",
     "Mapeados": "T18.24",
     "Justificativa": "A recomendação fala sobre a instalação e manuais de jogo, manuais são uma forma de explicar conteúdo do jogo para a pessoa jogadora.",
     "Texto Original": "Provide manuals and installation instructions and game setup mechanisms.",
@@ -532,8 +532,8 @@
   },
   {
     "Numero": 60,
-    "Tags": " ED + menu + Apri",
-    "Texto Nosso": "Providencie teclas de atalho para interagir com opções do jogo e para acessar informações como salvar, sair, pausar etc.",
+    "Tags": " E. Dados + menu + Apri",
+    "Texto Nosso": "Forneça teclas de atalho para interagir com opções do jogo e para acessar informações como salvar, sair, pausar etc.",
     "Mapeados": "T18.26 + P23.4 + A17.5 + G13.25 + C24.28",
     "Justificativa": "As teclas de atalho são uma forma de entrada da pessoa usuária, as opções do jogo poderão estar dispostas em menus e a existência dessas teclas de atalho melhoram a experiência da pessoa usuária.",
     "Texto Original": "Provide shortcut keys to interact in the game options and to access information, such as to save, exit, pause, access help, and so on",
@@ -559,8 +559,8 @@
   },
   {
     "Numero": 63,
-    "Tags": "CJ",
-    "Texto Nosso": "Providencie opções gráficas como por exemplo: desabilitar gráficos 3D, permitir customizar as cores, brilho e contraste, tamanho e fontes de texto.",
+    "Tags": "Conf. Jogo",
+    "Texto Nosso": "Forneça opções gráficas como por exemplo: desabilitar gráficos 3D, permitir customizar as cores, brilho e contraste, tamanho e fontes de texto.",
     "Mapeados": "T18.31 + A17.3.1 + A17.3.2",
     "Justificativa": "As opções gráficas são uma configuração do jogo.",
     "Texto Original": "Provide graphic settings options, such as disable 3D graphics, enable color customization, brightness, contrast and text and font size.",
@@ -573,12 +573,12 @@
     "Mapeados": "C24.4.1",
     "Justificativa": "Os inimigos são uma parte do ambiente, portanto informações dos inimigos é informação do ambiente.",
     "Texto Original": "Enemy marking: recommends the application of “different sounds for different enemy strengths. As larger enemies approach, the sound could get progressively louder or more fierce to alert the visually impaired gamer.”",
-    "MAE": "EVAHs + Regras"
+    "MAE": "EVAHs + Regras + Mecanica"
   },
   {
     "Numero": 65,
     "Tags": "Info G + TA + Menu + Instalação",
-    "Texto Nosso": "Providencie dublagem pré gravada para o texto incluindo menus e o processo de instalação, se não for possível, garanta que o leitor de telas ou sintetizador do jogo funcione de forma adequada.",
+    "Texto Nosso": "Forneça dublagem pré gravada para o texto incluindo menus e o processo de instalação, se não for possível, garanta que o leitor de telas ou sintetizador do jogo funcione de forma adequada.",
     "Mapeados": "C24.10 + P23.7",
     "Justificativa": "As dublagens oferecem informações sobre o jogo como um todo. O leitor de telas e o sintetizador do jogo são TAs. Os menus e o processo de instalação estão incluídos nessas dublagens.",
     "Texto Original": "Text to speech: suggests to “provide pre-recorded dubbing for the text, including menus and installers. If it is not possible, to ensure the proper functioning of screen reader or game built-in speech synthesizer.”",
@@ -604,7 +604,7 @@
   },
   {
     "Numero": 68,
-    "Tags": " ED ",
+    "Tags": " E. Dados ",
     "Texto Nosso": "Os elementos interativos/controles virtuais devem ser grandes e bem espaçados.",
     "Mapeados": "C24.18",
     "Justificativa": "Os elementos interativos/controles virtuais são meios de entrada.",
@@ -622,7 +622,7 @@
   },
   {
     "Numero": 70,
-    "Tags": "CJ + Apri",
+    "Tags": "Conf. Jogo + Apri",
     "Texto Nosso": "Inclua configuração padrão para diversos grupos como pessoas com deficiência visual, motora ou auditiva.",
     "Mapeados": "C24.35",
     "Justificativa": "As configurações padrão são uma configuração do jogo. A existência de configurações padrão para diferentes grupos facilita a configuração do jogo para atender às necessidades de cada pessoa jogadora.",
