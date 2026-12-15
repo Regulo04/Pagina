@@ -2,7 +2,7 @@ let dados = [];
 const colunasOcultas = new Set();
 
 const mapeamentoFiltros = {
-  "filtro_Tag_ED": " ED ",
+  "filtro_Tag_ED": " E. Dados ",
   "filtro_Tag_TA": "TA",
   "filtro_Tag_QV": "Apri",
   "filtro_Tag_InfoE": "Info E",
@@ -14,7 +14,7 @@ const mapeamentoFiltros = {
   "filtro_Tag_Menu": "Menu",
   "filtro_Tag_Desafio": "Desafio",
   "filtro_Tag_Historia": "Historia",
-  "filtro_Tag_CJ": "CJ",
+  "filtro_Tag_CJ": "Conf. Jogo",
   "filtro_Tag_Tutorial": "Tutorial"
 };
 
@@ -104,7 +104,7 @@ function atualizarTabela() {
     }
   });
 
-  const campo = mapeamento === mapeamentoFiltrosMAE ? "MAE" : "Tags";
+  const campo = mapeamento === mapeamentoFiltrosMAE ? "MAE" : "Marcadores";
   let dadosFiltrados = dados;
   if (filtros.length > 0) {
     dadosFiltrados = dados.filter(item =>
@@ -130,12 +130,12 @@ async function loadTable() {
 }
 
 function iniciar() {
-  // checkboxes from BOTH groups
+
   [...Object.keys(mapeamentoFiltros), ...Object.keys(mapeamentoFiltrosMAE)].forEach(id => {
     document.getElementById(id)?.addEventListener("change", atualizarTabela);
   });
 
-  // radios: swap the visible div, then refresh the table
+
   ["TAG", "MAE"].forEach(id => {
     document.getElementById(id)?.addEventListener("change", () => {
       atualizarVisibilidade();
