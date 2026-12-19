@@ -1,5 +1,6 @@
 let dados = [];
 const colunasOcultas = new Set();
+let ordenacaoMapeados = null; // null | "desc" | "asc"
 
 const mapeamentoFiltros = {
   "filtro_Tag_ED": " E. Dados ",
@@ -29,6 +30,14 @@ const mapeamentoFiltrosMAE = {
   "filtro_Mae_Objetivos": "Objetivos"
 };
 
+function contarMapeados(valor) {
+  const texto = String(valor ?? "").trim();
+  if (!texto) return 0;
+
+  const ultimo = texto.slice(-1); // último caractere da célula
+  return /\d/.test(ultimo) ? Number(ultimo) : 0;
+}
+
 function generateTable(data) {
   if (!data || data.length === 0) {
     const mensagem = document.createElement("p");
@@ -49,6 +58,25 @@ function generateTable(data) {
       colunasOcultas.add(column);
       atualizarTabela();
     });
+
+    if (column === "Mapeados") {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.style.marginLeft = "6px";
+      btn.title = "Ordenar pela quantidade de entradas";
+      btn.textContent =
+        ordenacaoMapeados === "desc" ? "▼" :
+        ordenacaoMapeados === "asc" ? "▲" : "⇅";
+      btn.addEventListener("click", e => {
+        e.stopPropagation(); // 
+        ordenacaoMapeados =
+          ordenacaoMapeados === null ? "desc" :
+          ordenacaoMapeados === "desc" ? "asc" : null;
+        atualizarTabela();
+      });
+      th.appendChild(btn);
+    }
+
     header.appendChild(th);
   });
   table.appendChild(header);
@@ -110,6 +138,13 @@ function atualizarTabela() {
     dadosFiltrados = dados.filter(item =>
       item[campo] &&
       filtros.some(filtro => String(item[campo]).toLowerCase().includes(filtro))
+    );
+  }
+
+  if (ordenacaoMapeados) {
+    const fator = ordenacaoMapeados === "desc" ? -1 : 1;
+    dadosFiltrados = [...dadosFiltrados].sort(
+      (a, b) => fator * (contarMapeados(a.Mapeados) - contarMapeados(b.Mapeados))
     );
   }
 
